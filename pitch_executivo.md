@@ -1,4 +1,4 @@
-# Pitch executivo:
+# Pitch executivo
 
 **Para:** Diretoria do Beta Bank
 
