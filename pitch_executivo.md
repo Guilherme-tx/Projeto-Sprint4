@@ -1,4 +1,4 @@
-# Pitch executivo: Mensagens de retenção mais rápidas e mensuráveis
+# Pitch executivo:
 
 **Para:** Diretoria do Beta Bank
 
